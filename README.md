@@ -1,2 +1,2 @@
-# Bar-
+# Barıs
 Barış Yüksel binance bot 
